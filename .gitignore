@@ -1,0 +1,41 @@
+# -----------------------
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+env/
+venv/
+.venv/
+env_number_plate_detection/
+
+# Streamlit cache
+.streamlit/
+logs/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Datasets (too large for GitHub)
+dataset/
+!dataset/data.yaml   # keep only data.yaml (ignore images/labels/annotations)
+
+# YOLO runs and logs
+runs/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# EDA reports (can be large)
+eda_report/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor configs
+.vscode/
+.idea/
